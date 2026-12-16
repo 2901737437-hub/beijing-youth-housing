@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="北京2026年7月3300套青年保障房的空间分布、租金与就业可达性观察。">
+<meta name="theme-color" content="#0b2446">
+<title>住进保障房，上班有多远？｜北京青年保障房</title>
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/echarts.min.js"></script>
+<script type="module" src="assets/story.js"></script>
+<script type="module" src="assets/context-charts.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#distribution">跳到正文</a>
+<header class="site-header">
+  <div class="nav-shell">
+    <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="28" height="28">北京青年保障房</a>
+    <button id="nav-toggle" type="button" aria-expanded="false" aria-controls="chapters">章节目录</button>
+    <nav id="chapters" aria-label="章节目录">
+      <a href="#distribution">房源分布</a><a href="#rent">租金差异</a><a href="#subway">地铁接驳</a><a href="#commute">就业可达性</a><a href="#compare">项目对照</a><a href="#methods">研究说明</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-labelledby="title">
+  <div class="shell hero-shell">
+    <div class="hero-copy">
+      <p class="edition">数据新闻 / 北京 · 2026年7月</p>
+      <h1 id="title">住进保障房，上班有多远？</h1>
+      <p class="subtitle">从北京3300套青年保障房出发，看租金、地铁接驳与就业可达性。</p>
+      <p class="byline">王元佑、袁迪、张怡雯</p>
+    </div>
+    <figure class="hero-image">
+      <img src="assets/commute-cover.webp" alt="蓝色暮光里，通勤者走出地铁站，向住宅楼亮灯的街区走去" width="1600" height="900" fetchpriority="high">
+      <figcaption>下班途中的北京街区想象。AI 生成插图。</figcaption>
+    </figure>
+  </div>
+  <dl class="shell facts-grid" aria-label="7月配租规模">
+    <div><dt><strong>3,300</strong><span>套</span></dt><dd>本批次房源</dd></div>
+    <div><dt><strong>69</strong><span>个</span></dt><dd>住房项目</dd></div>
+    <div><dt><strong>14</strong><span>个</span></dt><dd>覆盖地区，含经开区</dd></div>
+  </dl>
+</section>
+<article class="shell story">
+  <div class="standfirst">
+    <p>刚到北京工作，选房往往要同时算两笔账：每月交多少租金，每天花多久到公司？</p>
+    <p>2026年7月，北京启动面向近五届毕业生及青年人才的专项配租。这批房源中，有些项目到地铁站的骑行距离都在一公里以内，估算月租仍能相差几千元。我们先看房源和租金，再把国贸、中关村、望京纳入公共交通路线采集计划。文中的房源统计均以7月批次为准。</p>
+  </div>
+
+  <section id="commute-context" class="chapter">
+    <figure class="figure news-chart" aria-labelledby="commute-context-title">
+      <h2 id="commute-context-title">在北京，有多少人上班要花一个小时以上？</h2>
+      <p class="chart-lead">在北京，接近三成通勤者单程上班需要60分钟以上。对于初入职场的年轻人来说，租金更低的房子，是否也意味着更长的通勤时间？</p>
+      <div class="dots-comparison" aria-label="2024年单程通勤时间对比">
+        <div class="dots-group">
+          <h3>北京</h3>
+          <p class="dots-rate"><strong>29<span>%</span></strong></p>
+          <div class="dot-grid" data-lit="29" aria-hidden="true"></div>
+        </div>
+        <div class="dots-group">
+          <h3>全国45个主要城市平均</h3>
+          <p class="dots-rate"><strong>12<span>%</span></strong></p>
+          <div class="dot-grid" data-lit="12" aria-hidden="true"></div>
+        </div>
+        <div class="dots-average">单程平均通勤时间 <strong>47<small>分钟</small></strong></div>
+        <div class="dots-average">单程平均通勤时间 <strong>35<small>分钟</small></strong></div>
+      </div>
+      <p class="figure-key"><i class="dot-key" aria-hidden="true"></i> 每个圆点代表1个百分点，蓝色表示单程通勤60分钟以上的占比。</p>
+      <figcaption class="figure-credit">
+        <p><strong>数据来源</strong> 中国城市规划设计研究院等<a href="https://renqi.map.baidu.com/reports/landing?id=189" target="_blank" rel="noopener">《2025年中国主要城市通勤监测报告》</a>，第17—20页。</p>
+        <p><strong>统计说明</strong> 数据反映2024年中心城区通勤人口的通勤特征，比较北京与全国45个主要监测城市的平均水平。这些数据提供城市通勤背景。本批保障房承租人的实际通勤情况尚无调查数据。</p>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section id="distribution" class="chapter">
+    <div class="section-intro">
+      <div class="section-heading">
+        <p class="section-kicker">房源分布</p>
+        <h2>近七成房源，集中在这三个区</h2>
+      </div>
+      <p>丰台、朝阳、房山分别提供880套、800套和562套，合计占本批房源的67.9%。房山有20个项目，是项目数最多的地区。衡量供给时，项目数量和房源套数要分别看。</p>
+    </div>
+    <figure class="figure">
+      <div class="figure-heading"><h3>图1　北京新毕业大学生专项配租房源分布</h3><a href="https://datawrapper.dwcdn.net/GePo5/7/" target="_blank" rel="noopener">打开原地图</a></div>
+      <p class="chart-note">圆点大小表示房源套数，颜色表示估算月租金。</p>
+      <iframe id="housing-map" title="Datawrapper 北京青年保障房分布交互地图" src="https://datawrapper.dwcdn.net/GePo5/7/" height="660" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <p class="figure-key">悬停或点按圆点查看项目明细。</p>
+      <figcaption class="figure-credit"><p><strong>数据来源</strong> 小组发布的<a href="data/datawrapper-GePo5-v7.csv" download>Datawrapper 地图第7版数据</a>及<a href="data/original/北京青年配租69项目全量数据.csv" download>2026年7月房源原始表</a>。</p><p><strong>统计说明</strong> 月租金额由公告租金单价乘以面积区间中点估算。原地图内的公告链接指向5月批次，本图点位与套数已按7月表核对。</p></figcaption>
+    </figure>
+  </section>
+
+  <section id="jobs-and-housing" class="chapter">
+    <figure class="figure news-chart" aria-labelledby="jobs-housing-title">
+      <h2 id="jobs-housing-title">工作和保障房，集中在同样的地方吗？</h2>
+      <p class="chart-lead">朝阳区的从业人员占比最高，也供应了本批约四分之一的房源。海淀区的从业人员占比位居第二，这一批配租在海淀没有列出房源。</p>
+      <div id="district-mirror" class="district-mirror" aria-describedby="mirror-instructions">
+        <div class="mirror-axis mirror-columns" aria-hidden="true">
+          <div class="mirror-axis-side mirror-axis-jobs">
+            <strong>从业人员占比</strong>
+            <div class="mirror-ticks"><span>30%</span><span>20%</span><span>10%</span><span>0%</span></div>
+          </div>
+          <span class="mirror-district">地区</span>
+          <div class="mirror-axis-side mirror-axis-housing">
+            <strong>房源套数占比</strong>
+            <div class="mirror-ticks"><span>0%</span><span>10%</span><span>20%</span><span>30%</span></div>
+          </div>
+        </div>
+        <div id="mirror-rows"><p class="chart-note" role="status">正在读取7月房源与分区就业数据。</p></div>
+      </div>
+      <p class="figure-key" id="mirror-instructions"><span><i class="mirror-key jobs-key" aria-hidden="true"></i>2023年末就业</span><span><i class="mirror-key housing-key" aria-hidden="true"></i>2026年7月房源</span><span>悬停、点按或用键盘聚焦地区可查看套数与占比。</span></p>
+      <figcaption class="figure-credit">
+        <p><strong>数据来源</strong> ① 北京市统计局、北京市第五次全国经济普查领导小组办公室<a href="https://tjj.beijing.gov.cn/zxfbu/202503/P020250313413828494860.pdf" target="_blank" rel="noopener">《北京市第五次全国经济普查公报（第七号）——分区域基本情况》</a>，2025年3月13日，表2。② <a href="data/original/北京青年配租69项目全量数据.csv" download>2026年7月北京青年专项配租房源信息表（CSV）</a>，由本组清洗、整理与统计。</p>
+        <p><strong>统计说明</strong> 就业占比为2023年末各地区第二、第三产业法人单位从业人员占全市同类从业人员的比重，沿用官方公布值。房源占比为2026年7月各地区专项配租套数占本批3300套的比重。两项指标的年份、统计对象及分母不同，比较限于空间分布。比例差无法估算住房缺口或证明实际职住错配。</p>
+        <p><strong>补充说明</strong> 分地区就业数据不包括铁路运输业，分区加总不等于全市合计。经开区房源按7月原表单列，就业侧标为“口径待核”。待确认原表经开区和普查表中亦庄新城及其核心区的边界对应关系后，再补充处理方法。</p>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section id="rent" class="chapter">
+    <div class="section-intro">
+      <div class="section-heading">
+        <p class="section-kicker">租金差异</p>
+        <h2>按平方米算，首尾相差约4.3倍</h2>
+      </div>
+      <p>石景山区和平谷区分列两端，约为每平方米每月72.0元和16.9元，相差约4.3倍。石景山区本批仅有1个项目，排名描述的是本批配租房源。</p>
+    </div>
+    <figure class="figure">
+      <div class="figure-heading"><h3>图2　各地区套数加权平均公告租金单价</h3><a href="charts/ranking.html" target="_blank" rel="noopener">打开原图</a></div>
+      <p class="chart-note">单位为元／平方米·月。</p>
+      <div class="chart-scroll" tabindex="0" aria-label="原版租金排名图，窄屏可横向滑动">
+        <iframe class="original-chart ranking" src="charts/ranking.html" title="原版各地区公告租金单价排名图" loading="lazy" sandbox="allow-scripts allow-downloads"></iframe>
+      </div>
+      <p class="figure-key">点按条形查看区级数值，原图可开关着色与中位数参考线。<span class="mobile-hint">窄屏可左右滑动查看完整图表。</span></p>
+      <figcaption class="figure-credit"><p><strong>数据来源</strong> 第二组原版排名图及<a href="data/original/北京青年配租69项目全量数据.csv" download>2026年7月房源原始表</a>。</p><p><strong>统计说明</strong> 将区内各项目的公告租金单价按房源套数加权平均，单位为元／平方米·月。</p></figcaption>
+      <details class="data-details"><summary>查看各地区数据表</summary><div id="rent-table" class="table-wrap"></div></details>
+    </figure>
+  </section>
+
+  <section id="subway" class="chapter">
+    <div class="section-intro">
+      <div class="section-heading">
+        <p class="section-kicker">地铁接驳</p>
+        <h2>骑得更远，租金更低吗？</h2>
+      </div>
+      <p>64条记录中，地铁骑行距离与公告单价总体呈负相关（Pearson r ≈ −0.43）。距离相近的项目仍有明显价差。切换到行政区着色视图，看看这些项目是否集中在相同地区。</p>
+    </div>
+    <figure class="figure" aria-labelledby="subway-figure">
+      <div class="figure-heading"><h3 id="subway-figure">公告租金单价与地铁接驳距离</h3></div>
+      <p class="chart-note">横轴为到最近运营地铁站的骑行距离（公里），纵轴为公告租金单价（元／平方米·月），气泡大小代表房源套数。<span class="mobile-hint">窄屏可左右滑动查看完整图表。</span></p>
+      <div class="tabs" role="tablist" aria-label="地铁接驳图表视图">
+        <button id="tab-mono" role="tab" aria-selected="true" aria-controls="panel-mono">总体关联</button>
+        <button id="tab-district" role="tab" aria-selected="false" aria-controls="panel-district" tabindex="-1">行政区分组</button>
+      </div>
+      <div id="panel-mono" role="tabpanel" aria-labelledby="tab-mono">
+        <div class="panel-note"><span><strong>图3　总体关联</strong>。点按气泡查看项目。可在原图开关趋势线。</span><a href="charts/mono.html" target="_blank" rel="noopener">打开单色原图</a></div>
+        <div class="chart-scroll" tabindex="0" aria-label="原版单色气泡图，窄屏可横向滑动">
+          <iframe class="original-chart mono" src="charts/mono.html" title="原版单色租金与骑行距离气泡图" loading="lazy" sandbox="allow-scripts allow-downloads"></iframe>
+        </div>
+      </div>
+      <div id="panel-district" role="tabpanel" aria-labelledby="tab-district" hidden>
+        <div class="panel-note"><span><strong>图4　行政区分组</strong>。点击原图右侧地区名可聚焦该地区。</span><a href="charts/district.html" target="_blank" rel="noopener">打开分区原图</a></div>
+        <div class="chart-scroll" tabindex="0" aria-label="原版分区气泡图，窄屏可横向滑动">
+          <iframe class="original-chart district" data-src="charts/district.html" title="原版分区着色的租金与骑行距离气泡图" sandbox="allow-scripts allow-downloads"></iframe>
+        </div>
+      </div>
+      <figcaption class="figure-credit"><p><strong>数据来源</strong> 第二组原版气泡图及<a href="data/original/最新-北京青年配租69项目_地铁距离完善表%20副本%202.xlsx" download>7月地铁距离完善表</a>。</p><p><strong>统计说明</strong> 图3与图4共用64条项目记录。延庆、密云、怀柔合计5个项目在完善表中标记为“区内未通地铁站”，未进入气泡图。统计结果描述样本内关联。</p></figcaption>
+    </figure>
+  </section>
+
+  <section id="commute" class="chapter chapter-commute">
+    <div class="section-intro">
+      <div class="section-heading">
+        <p class="section-kicker">就业可达性</p>
+        <h2>预算定了，去哪个就业区更方便？</h2>
+      </div>
+      <p>同样的预算，在国贸、中关村或望京上班，能选到的房源可能不同。先调整估算月租预算，查看这一档包含多少房源。公共交通路线预计耗时将以每个项目到三个目的地分别查询。</p>
+    </div>
+    <figure class="figure commute-figure">
+      <div class="figure-heading"><h3>图5　预算内且满足公共交通耗时限制的房源占比</h3></div>
+      <p class="chart-note">横轴为预计耗时上限（分钟），纵轴为满足预算与该耗时上限的套数占全部3300套的比例。</p>
+      <div class="budget-controls">
+        <label for="budget">估算月租预算上限（元／月）</label>
+        <select id="budget" disabled><option value="">不限预算</option></select>
+        <p id="budget-result" class="budget-result" aria-live="polite">不限预算 · 69个项目，3,300套房源</p>
+      </div>
+      <div class="route-legend" aria-label="目的地颜色">
+        <span><i></i>国贸</span><span><i></i>中关村</span><span><i></i>望京</span>
+      </div>
+      <div class="commute-plot">
+        <div id="commute-chart" aria-label="公共交通预计耗时累计分布折线图"></div>
+        <p id="route-empty" class="empty-state" role="status">公共交通路线数据待补充</p>
+      </div>
+      <p id="route-summary" class="route-summary" aria-live="polite">计划查询 69 × 3 = 207 条路线。当前可使用预算筛选。</p>
+      <details id="route-details" class="data-details" hidden><summary>查看当前预算下的路线覆盖与累计套数</summary><div id="route-table" class="table-wrap"></div><div id="curve-table" class="table-wrap"></div></details>
+      <figcaption class="figure-credit"><p><strong>数据来源</strong> 预算与套数取自<a href="data/datawrapper-GePo5-v7.csv" download>Datawrapper 地图第7版数据</a>及<a href="data/original/北京青年配租69项目全量数据.csv" download>2026年7月房源原始表</a>。公共交通路线数据待采集。</p><p><strong>统计说明</strong> 预算档位取自按套数加权的估算月租四分位数。路线分为查询成功、确认不可达、查询失败和缺失。缺失与失败保留未知状态。部分路线缺失时，曲线仅统计已确认满足条件的房源。</p></figcaption>
+    </figure>
+  </section>
+
+  <section id="compare" class="chapter">
+    <div class="section-intro">
+      <div class="section-heading">
+        <p class="section-kicker">项目对照</p>
+        <h2>月租从689元到8602元，看看这三个项目</h2>
+      </div>
+      <p>取本批估算月租最低的燕保·喜悦家、朝阳区供应套数最多的燕保·北焦家园，以及估算月租最高的燕保·平乐园家园。北焦和平乐园的骑行距离接近，估算月租分别约为3139.50元和8601.51元，两者的公告租金单价和面积中点也不同。</p>
+    </div>
+    <figure class="figure comparison-figure">
+      <div class="figure-heading"><h3>三个项目的租金、供给与出行条件</h3></div>
+      <div id="comparison" class="comparison-grid" aria-live="polite"><p>正在读取项目数据。</p></div>
+      <figcaption class="figure-credit"><p><strong>数据来源</strong> <a href="data/datawrapper-GePo5-v7.csv" download>Datawrapper 地图第7版数据</a>及<a href="data/original/最新-北京青年配租69项目_地铁距离完善表%20副本%202.xlsx" download>7月地铁距离完善表</a>。</p><p><strong>统计说明</strong> 估算月租以项目面积区间中点计算。公共交通时间为指定条件下的路线规划估计。</p></figcaption>
+    </figure>
+  </section>
+
+  <section id="methods" class="chapter closing">
+    <div class="section-intro">
+      <div class="section-heading">
+        <p class="section-kicker">结论与研究说明</p>
+        <h2>租金之外，还要算上通勤</h2>
+      </div>
+      <p>本批房源的供给集中在少数地区，区际加权平均公告租金单价首尾相差约4.3倍。骑行接驳距离能提供一个选房线索，近似距离下仍可能遇到不同的租金水平。哪一档预算能在指定时间内到达就业地，还有待公共交通路线结果回答。</p>
+    </div>
+    <div class="method-grid">
+      <div>
+        <h3>政策批次与分析范围</h3>
+        <p>7月批次覆盖14个地区（含经开区），包括59个公租房项目和10个保租房项目。5月6日的清洗表明细有50条记录、3500套、12个地区，数据单独保留。</p>
+        <h3>数据清洗与租金口径</h3>
+        <p>小组核对了项目名称、地址、套数、单价和面积。地图以 WGS84 坐标定位，多地址项目取主位置。网站按同名项目核对地图表、全量 CSV 和地铁距离完善表，以全量 CSV 编号连接项目和路线。公告租金单价按套数在地区内加权，项目估算月租沿用地图表字段。</p>
+        <h3>交通口径与研究局限</h3>
+        <p>地铁接驳采用完善表中的运营站骑行距离。全量 CSV 的直线距离与完善表有版本差异。原气泡图保留64条记录，按项目未加权，一元线性拟合 R² 约为0.19。按11个地区组的项目均值拟合，样本内 R² 约为0.63。两项结果无法识别各因素的独立作用。部分地区仅一个项目，样本也仅覆盖本批配租房源。</p>
+        <p>公共交通规划需记录查询平台、起终点、出发时点、查询时间与方案选择规则。规划耗时随班次和换乘变化，且仅对应三个指定就业目的地。</p>
+      </div>
+      <div>
+        <h3>资料与参考</h3>
+        <ul class="source-list">
+          <li>中国城市规划设计研究院等<a href="https://renqi.map.baidu.com/reports/landing?id=189" target="_blank" rel="noopener">《2025年中国主要城市通勤监测报告》</a>，第17—20页。图中引用2024年中心城区通勤人口数据。</li>
+          <li>北京市统计局、北京市第五次全国经济普查领导小组办公室<a href="https://tjj.beijing.gov.cn/zxfbu/202503/P020250313413828494860.pdf" target="_blank" rel="noopener">《北京市第五次全国经济普查公报（第七号）——分区域基本情况》</a>，2025年3月13日，表2。分区就业数据不含铁路运输业。</li>
+          <li><a href="data/original/北京青年配租69项目全量数据.csv" download>2026年7月北京青年专项配租房源信息表（CSV）</a>，由本组清洗、整理与统计。地区房源占比统一以3300套为分母。</li>
+          <li>《覆盖近五届毕业生及青年人才 3300套专项保障房房源启动配租》，《北京日报》，2026年7月21日。<a href="assets/image3.png">查看汇报所附报道截图</a></li>
+          <li>《关于北京保障房中心部分房源面向新毕业大学生专项配租的公告》，北京保障房中心，2026年5月6日。<a href="https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202605/t20260506_4638085.html">查看5月官方公告</a></li>
+          <li>第二组原汇报、Datawrapper 发布数据、三张原创离线图表及配租资料。<a href="https://datawrapper.dwcdn.net/GePo5/7/">查看原地图</a></li>
+        </ul>
+        <h3>数据下载</h3>
+        <ul class="download-list">
+          <li><a download href="data/original/北京青年配租69项目全量数据.csv">7月69项目全量数据（CSV）</a></li>
+          <li><a download href="data/original/最新-北京青年配租69项目_地铁距离完善表%20副本%202.xlsx">7月地铁距离完善表（Excel）</a></li>
+          <li><a download href="data/datawrapper-GePo5-v7.csv">Datawrapper 原始地图数据（CSV）</a></li>
+          <li><a download href="data/original/北京新毕业大学生专项配租_表格清洗.xlsx">5月配租清洗表（Excel）</a></li>
+          <li><a href="downloads/README.md">本地预览与部署说明</a></li>
+          <li><a href="downloads/data-audit.md">原始文件清单与数据核对记录</a></li>
+          <li><a download href="downloads/beijing-classroom.zip">课堂离线版（ZIP，解压后打开 index.html）</a></li>
+          <li><a download href="downloads/beijing-youth-housing.zip">完整网站源码与原始资料（ZIP）</a></li>
+        </ul>
+        <h3>成员与版权</h3>
+        <p>第二组 · 王元佑、袁迪、张怡雯。成员具体分工待小组补充。本作品用于课程学习，原始公告、报道、地图底图及转载图片权利归各权利人。</p>
+      </div>
+    </div>
+    <details class="open-issues">
+      <summary>待确认事项</summary>
+      <ul>
+        <li>汇报第3页写作59个项目。7月全量资料为69个项目，其中59个为公租房项目。原页总数的写法待小组确认。</li>
+        <li>需确认7月房源表中经开区与普查中的亦庄新城及其核心区的边界对应关系。</li>
+        <li>尚缺研究方案 Word、7月官方原始公告直链和路线采集结果。路线计划覆盖207个起终点组合。</li>
+        <li>相对全量 CSV，完善表有14个项目的站名不同、51个项目的直线距离数值不同。本网站用完善表的骑行距离展示项目对照。</li>
+      </ul>
+    </details>
+  </section>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="shell"><span>北京青年保障房 · 第二组课程作品</span><a href="#top">返回页首</a></div>
+</footer>
+<noscript><p class="no-script">启用 JavaScript 可切换图表、查看项目对照和使用预算筛选。</p></noscript>
+</body>
+</html>

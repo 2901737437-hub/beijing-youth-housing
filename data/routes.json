@@ -1,0 +1,9 @@
+{
+  "provider": null,
+  "departure": null,
+  "queriedAt": null,
+  "strategy": null,
+  "origins": null,
+  "destinationPoints": {"guomao": null, "zhongguancun": null, "wangjing": null},
+  "records": []
+}
