@@ -22,7 +22,7 @@ python3 -m http.server 8000 --directory dist
 | `dist/data/original/` | 上传的两份 Excel 和一份全量 CSV，保留原名与原内容 |
 | `dist/data/datawrapper-GePo5-v7.csv` | Datawrapper 地图 v7 发布的原始数据 |
 | `dist/data/projects.json` | 核对后的7月派生数据，项目编号沿用全量 CSV |
-| `dist/data/routes.json` | 公共交通路线输入，目前为无记录的模板 |
+| `dist/data/routes.json` | 公共交通路线输入，已录入207个组合，206条有效耗时，1条未取得合规方案 |
 | `scripts/prepare_data.py` | 核对项目键、两批资料、原图样本、租金与距离，生成 `projects.json` |
 | `资料核对.md` | 源文件清单、统计口径、核对结果与待确认事项 |
 | `source/` | 源码包内的原始小组汇报 |
@@ -51,7 +51,7 @@ python3 scripts/prepare_data.py
 | `failed` | `null` | 超时、报错等查询失败 |
 | `missing` | `null` | 尚未查询或结果缺失。也可省略该组合 |
 
-计划有207个组合。保留各次查询原始响应、明确起终点、时间、查询规则和状态依据。路线数据有覆盖缺口时，折线仅显示已确认满足条件的下限。对未获得任何可判定结果的目的地省略整条线。覆盖表统计当前预算内的项目数与套数。分母始终为3300套。预算上限使用按套数排序的估算月租 P25、P50、P75；恰好等于预算和耗时门槛的项目纳入。累计曲线按已知耗时节点阶梯增长。
+本批有207个组合。保留各次查询原始响应、明确起终点、时间、查询规则和状态依据。路线数据有覆盖缺口时，折线仅显示已确认满足条件的下限。对未获得任何可判定结果的目的地省略整条线。覆盖表统计当前预算内的项目数与套数。分母始终为3300套。预算上限使用按套数排序的估算月租 P25、P50、P75；恰好等于预算和耗时门槛的项目纳入。累计曲线按已知耗时节点阶梯增长。
 
 ## 部署和提交
 
@@ -64,3 +64,9 @@ python3 scripts/prepare_data.py
 - 通勤点阵的两组百分比、平均分钟数及出处位于 `dist/index.html`。更新百分点时，两组大字与对应的 `data-lit` 数值应同步修改。
 - 就业占比独立存放在 `dist/data/beijing-employment-2023.json`，沿用经济普查表2的官方值。更换统计资料时同步更新图注、年份、参考链接和正文。
 - 镜像图的房源输入为 `dist/data/july-housing-by-district.json`。执行 `python3 scripts/prepare_housing_distribution.py` 可由7月原始 CSV 重新生成。脚本按地区累加套数并校验69个项目及3300套。图中经开区单列，就业边界待确认。
+
+## 就业可达性更新
+
+data/original/commute.csv 是路线清洗表，按项目编号和目的地编号关联。D01、D02、D03 依次对应国贸、中关村、望京。SUCCESS 读取预计耗时，NO_VALID_ROUTE 在 routes.json 中保留原状态并按 missing 处理，分钟数为空。项目对照和精确筛选读取 routes.json。
+两张 Flourish 图为内嵌数据的独立文件，更新路线时需同步导出 charts/reachable.html 和 charts/cumulative.html，并复算网页正文与表格。嵌入版仅读取自身地址，避免沙盒跨域访问父窗口。
+整数预算为1700、2340、3140元及不限。按清洗表估算月租和预计耗时筛选，含边界，每个目的地分别累加套数。条形图取60和90分钟，折线图按30至210分钟、每5分钟一档除以3300转为百分比。4个项目的月租与地图表相差0.01元，不影响整数分组。

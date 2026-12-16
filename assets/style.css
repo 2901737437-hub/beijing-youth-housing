@@ -315,3 +315,8 @@ thead th{background:#e5effb}
   .dots-comparison { gap: 9px 17px; }
   .dots-average { font-size: .78rem; }
 }
+.od-scroll{overflow-x:auto;background:white;margin:18px 0 10px}
+.od{height:min(76vw,735px)}
+.reachable{min-width:680px;height:clamp(530px,71vw,725px)}
+#precision>summary{cursor:pointer;font-weight:600;color:#214f80}
+@media(max-width:800px){.cumulative{height:650px}}
