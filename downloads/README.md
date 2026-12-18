@@ -70,3 +70,5 @@ python3 scripts/prepare_data.py
 data/original/commute.csv 是路线清洗表，按项目编号和目的地编号关联。D01、D02、D03 依次对应国贸、中关村、望京。SUCCESS 读取预计耗时，NO_VALID_ROUTE 在 routes.json 中保留原状态并按 missing 处理，分钟数为空。项目对照和精确筛选读取 routes.json。
 两张 Flourish 图为内嵌数据的独立文件，更新路线时需同步导出 charts/reachable.html 和 charts/cumulative.html，并复算网页正文与表格。嵌入版仅读取自身地址，避免沙盒跨域访问父窗口。
 整数预算为1700、2340、3140元及不限。按清洗表估算月租和预计耗时筛选，含边界，每个目的地分别累加套数。条形图取60和90分钟，折线图按30至210分钟、每5分钟一档除以3300转为百分比。4个项目的月租与地图表相差0.01元，不影响整数分组。
+
+项目对照中的双项目比较器位于 charts/compare.html，内嵌数据对应 commute.csv。更新路线或估算租金时同步更新 widget-data，租金单位为分，路线依次记录预计单程分钟数和全年往返小时数，缺失保留 null。

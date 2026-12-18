@@ -320,3 +320,6 @@ thead th{background:#e5effb}
 .reachable{min-width:680px;height:clamp(530px,71vw,725px)}
 #precision>summary{cursor:pointer;font-weight:600;color:#214f80}
 @media(max-width:800px){.cumulative{height:650px}}
+#choose-homes{margin-top:36px;padding-top:25px;scroll-margin-top:20px}
+#choose-homes h3{font:800 clamp(22px,3vw,30px)/1.4 var(--serif);color:var(--navy)}
+#home-picker{margin:20px 0 12px;background:var(--paper)}

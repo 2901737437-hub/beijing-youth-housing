@@ -223,6 +223,16 @@
       <div id="comparison" class="comparison-grid" aria-live="polite"><p>正在读取项目数据。</p></div>
       <figcaption class="figure-credit"><p><strong>数据来源</strong> <a href="data/datawrapper-GePo5-v7.csv" download>Datawrapper 地图第7版数据</a>及<a href="data/original/最新-北京青年配租69项目_地铁距离完善表%20副本%202.xlsx" download>7月地铁距离完善表</a>。路线来自腾讯地图，<a href="data/original/commute.csv" download>下载路线清洗表</a>。</p><p><strong>统计说明</strong> 估算月租以项目面积区间中点计算。公共交通时间为指定条件下的路线规划估计。</p></figcaption>
     </figure>
+    <figure class="figure comparison-figure" id="choose-homes">
+      <div class="figure-heading"><h3>换个上班地点，哪套房更合适？</h3></div>
+      <p class="chart-lead">福兴雅苑的估算月租比稻田保租房低约605元。去望京，它单程还省15分钟。把目的地换成中关村，反倒是稻田保租房快5分钟。</p>
+      <p class="chart-note">从69个项目里任选两处，按地区筛选或搜索项目名。蓝色代表项目 A，橙色代表项目 B。</p>
+      <iframe id="home-picker" title="自选两处房源，比较估算月租、单程及全年通勤时间" src="charts/compare.html" sandbox="allow-scripts" height="780" loading="lazy"></iframe>
+      <figcaption class="figure-credit">
+        <p><strong>数据来源</strong> 2026年7月北京青年专项配租房源信息表、腾讯地图公共交通路线规划 API。<a href="data/original/commute.csv" download>下载房源与路线清洗表（CSV）</a></p>
+        <p><strong>统计说明</strong> 月租按面积区间中点估算，差额先相减再取整。以2026年12月16日早8点出发的预计单程耗时为基准，假设往返用时相同、每月通勤22天，按12个月折算全年时间。每个工作日按8小时换算。未取得合规路线时不计算时间差。</p>
+      </figcaption>
+    </figure>
   </section>
 
   <section id="methods" class="chapter closing">

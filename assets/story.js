@@ -273,3 +273,14 @@ main().catch(error => {
   get('route-empty').textContent = '房源数据读取失败';
   console.error(error);
 });
+
+const homePicker = document.getElementById('home-picker');
+if (homePicker) {
+  window.addEventListener('message', event => {
+    if (event.source !== homePicker.contentWindow ||
+        event.data?.type !== 'beijing-youth-housing:compare-resize') return;
+    const height = event.data.height;
+    if (Number.isInteger(height) && height >= 350 && height <= 2400) homePicker.height = height;
+  });
+  homePicker.contentWindow.postMessage({type:'beijing-youth-housing:compare-measure'}, '*');
+}
